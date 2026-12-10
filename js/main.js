@@ -89,6 +89,29 @@
     }
   }
 
+  if (solutionField) {
+    var detailMap = {
+      'Corporate Uniforms & Workwear': 'detail-uniforms',
+      'Aviation Uniforms & Accessories': 'detail-aviation',
+      'Corporate Gifts & Merchandise': 'detail-gifts',
+      'Digital Facility Management': 'detail-facility',
+      'Commercial AC & Kitchen Services': 'detail-ac',
+      'Event Management': 'detail-events'
+    };
+    function syncDetails() {
+      var openId = detailMap[solutionField.value] || '';
+      document.querySelectorAll('.cond-fields').forEach(function (block) {
+        var open = block.id === openId;
+        block.hidden = !open;
+        block.querySelectorAll('input, select, textarea').forEach(function (field) {
+          field.disabled = !open;
+        });
+      });
+    }
+    solutionField.addEventListener('change', syncDetails);
+    syncDetails();
+  }
+
   var year = document.getElementById('currentYear');
   if (year) year.textContent = new Date().getFullYear();
 

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="wfTitle wfDesc">
+  <title id="wfTitle">Illustrative facility management workflow</title>
+  <desc id="wfDesc">A diagram of five steps: a QR label on a facility point, an employee scan, a work order, a technician, and an SLA status. This is an illustration, not a software screenshot.</desc>
+  <rect width="1200" height="520" rx="24" fill="#0f172a"/>
+  <text x="48" y="56" fill="#93c5fd" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">ILLUSTRATIVE WORKFLOW</text>
+  <text x="48" y="92" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">QR facility reporting</text>
+  <text x="48" y="124" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="16">Not a screenshot of Planet10 software. The live system is the specialist partner platform.</text>
+  <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(70,180)">
+      <rect width="180" height="220" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <rect x="58" y="36" width="64" height="64" rx="6" fill="#fff"/>
+      <path d="M70 48h12v12H70zm16 0h12v12H86zM70 64h12v12H70zm16 0h4v4h-4zm8 0h8v4h-8zm-24 16h8v4h-8zm12 0h16v4H82z" fill="#0f172a"/>
+      <text x="90" y="140" fill="#f8fafc" font-size="16" font-weight="700">QR label</text>
+      <text x="90" y="166" fill="#94a3b8" font-size="13">On a facility point</text>
+    </g>
+    <g transform="translate(290,180)">
+      <rect width="180" height="220" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <rect x="62" y="32" width="56" height="96" rx="8" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+      <rect x="78" y="44" width="24" height="40" fill="#38bdf8"/>
+      <text x="90" y="156" fill="#f8fafc" font-size="16" font-weight="700">Scan</text>
+      <text x="90" y="182" fill="#94a3b8" font-size="13">Employee phone</text>
+    </g>
+    <g transform="translate(510,180)">
+      <rect width="180" height="220" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <rect x="42" y="36" width="96" height="72" rx="8" fill="#fff"/>
+      <path d="M54 54h72M54 70h48M54 86h60" stroke="#64748b" stroke-width="3"/>
+      <text x="90" y="140" fill="#f8fafc" font-size="16" font-weight="700">Work order</text>
+      <text x="90" y="166" fill="#94a3b8" font-size="13">Created for that point</text>
+    </g>
+    <g transform="translate(730,180)">
+      <rect width="180" height="220" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <circle cx="90" cy="58" r="18" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+      <path d="M58 108c8-18 56-18 64 0" fill="none" stroke="#e2e8f0" stroke-width="3"/>
+      <text x="90" y="148" fill="#f8fafc" font-size="16" font-weight="700">Technician</text>
+      <text x="90" y="174" fill="#94a3b8" font-size="13">Assigned by rules</text>
+    </g>
+    <g transform="translate(950,180)">
+      <rect width="180" height="220" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+      <rect x="40" y="40" width="100" height="12" rx="6" fill="#334155"/>
+      <rect x="40" y="40" width="72" height="12" rx="6" fill="#22c55e"/>
+      <rect x="40" y="64" width="100" height="12" rx="6" fill="#334155"/>
+      <rect x="40" y="64" width="40" height="12" rx="6" fill="#f59e0b"/>
+      <text x="90" y="116" fill="#f8fafc" font-size="16" font-weight="700">SLA status</text>
+      <text x="90" y="142" fill="#94a3b8" font-size="13">Monitored in the</text>
+      <text x="90" y="162" fill="#94a3b8" font-size="13">partner platform</text>
+    </g>
+    <path d="M250 290h40M470 290h40M690 290h40M910 290h40" stroke="#38bdf8" stroke-width="3" marker-end="url(#arr)"/>
+  </g>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0l8 4-8 4z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+</svg>
