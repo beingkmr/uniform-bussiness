@@ -1,8 +1,24 @@
 (function () {
+  var NAV_BP = 1180;
   var toggle = document.querySelector('.nav-toggle');
   var links = document.querySelector('.nav-links');
   var minimalNav = document.querySelector('.header-minimal .nav-right');
   var mobileMenu = links || minimalNav;
+
+  function closeDropdowns() {
+    document.querySelectorAll('.nav-dropdown').forEach(function (dropdown) {
+      dropdown.classList.remove('open');
+      var btn = dropdown.querySelector('.nav-dropdown-toggle');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  function closeMobileMenu() {
+    if (!mobileMenu || !toggle) return;
+    mobileMenu.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', 'Open menu');
+  }
 
   if (toggle && mobileMenu) {
     toggle.addEventListener('click', function (e) {
@@ -10,6 +26,7 @@
       var isOpen = mobileMenu.classList.toggle('open');
       toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       toggle.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+      if (!isOpen) closeDropdowns();
     });
   }
 
@@ -18,29 +35,59 @@
     var toggleBtn = dropdown.querySelector('.nav-dropdown-toggle');
     if (toggleBtn) {
       toggleBtn.addEventListener('click', function (e) {
-        if (window.innerWidth <= 768) {
-          e.preventDefault();
-          dropdown.classList.toggle('open');
+        e.preventDefault();
+        e.stopPropagation();
+        var willOpen = !dropdown.classList.contains('open');
+        closeDropdowns();
+        if (willOpen) {
+          dropdown.classList.add('open');
+          toggleBtn.setAttribute('aria-expanded', 'true');
         }
       });
     }
   });
 
-  document.addEventListener('click', function (e) {
-    if (window.innerWidth > 768) return;
-
-    if (!e.target.closest('.nav-dropdown')) {
-      dropdowns.forEach(function (dropdown) {
-        dropdown.classList.remove('open');
+  if (mobileMenu) {
+    mobileMenu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        if (window.innerWidth <= NAV_BP) closeMobileMenu();
       });
-    }
+    });
+  }
 
-    if (mobileMenu && toggle && !e.target.closest('.nav-container') && !e.target.closest('header nav')) {
-      mobileMenu.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-label', 'Open menu');
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.nav-dropdown')) closeDropdowns();
+
+    if (window.innerWidth <= NAV_BP && mobileMenu && toggle && !e.target.closest('header nav') && !e.target.closest('.nav-container')) {
+      closeMobileMenu();
     }
   });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeDropdowns();
+      closeMobileMenu();
+    }
+  });
+
+  var solutionField = document.getElementById('solution');
+  if (solutionField && window.URLSearchParams) {
+    var preset = new URLSearchParams(window.location.search).get('solution');
+    var solutionLabels = {
+      uniforms: 'Corporate Uniforms & Workwear',
+      aviation: 'Aviation Uniforms & Accessories',
+      gifts: 'Corporate Gifts & Merchandise',
+      facility: 'Digital Facility Management',
+      'ac-kitchen': 'Commercial AC & Kitchen Services',
+      events: 'Event Management'
+    };
+    var presetLabel = solutionLabels[preset] || preset;
+    if (presetLabel) {
+      Array.prototype.forEach.call(solutionField.options, function (option) {
+        if (option.value === presetLabel) solutionField.value = presetLabel;
+      });
+    }
+  }
 
   var year = document.getElementById('currentYear');
   if (year) year.textContent = new Date().getFullYear();

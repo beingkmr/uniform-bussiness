@@ -3,28 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact Us | Request a Quote | Planet10 Bengaluru</title>
-  <meta name="description" content="Contact Planet10 for B2B solutions quotes. Uniforms, merchandise, workplace blinds, AC services, chimney cleaning, IT asset management. Call +91-9886518538 or email contact@theplanet10.com." />
-  <meta name="keywords" content="contact Planet10, B2B solutions quote Bangalore, corporate solutions enquiry" />
+  <title>Contact Planet10 | Request a Business Quote</title>
+  <meta name="description" content="Request a Planet10 business quote. Call +91-9886518538, email contact@theplanet10.com, or send an enquiry for uniforms, gifts, facility management, AC, kitchen or events." />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Planet10" />
   <link rel="canonical" href="https://theplanet10.com/contact.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Planet10" />
-  <meta property="og:title" content="Contact Planet10 | Request a Quote" />
-  <meta property="og:description" content="Request a quote for B2B solutions. Uniforms, merchandise, workplace services, and more." />
+  <meta property="og:title" content="Contact Planet10 | Request a Business Quote" />
+  <meta property="og:description" content="Request a Planet10 business quote. Call +91-9886518538, email contact@theplanet10.com, or send an enquiry for uniforms, gifts, facility management, AC, kitchen or events." />
   <meta property="og:url" content="https://theplanet10.com/contact.html" />
   <meta property="og:image" content="https://theplanet10.com/images/logos/planet10-brand.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logos/planet10-logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/styles.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Planet10",
-    "image": "https://theplanet10.com/images/logos/planet10-brand.png",
+    "name": "Planet10 Corporate Solutions",
     "url": "https://theplanet10.com/contact.html",
     "telephone": "+91-9886518538",
     "email": "contact@theplanet10.com",
+    "image": "https://theplanet10.com/images/logos/planet10-brand.png",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura",
@@ -36,367 +40,179 @@
     "openingHours": "Mo-Sa 08:30-20:00"
   }
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="icon" href="images/logos/planet10-logo.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <div class="top-bar">
     <span>Monday – Saturday · 08:30 – 20:00</span>
     <div class="top-bar-phones">
       <a href="tel:+919886518538">+91-9886518538</a>
     </div>
   </div>
-
   <header>
-    <nav>
+    <nav aria-label="Primary">
       <a class="logo" href="index.html">
-        <img src="images/logos/planet10-logo-dark.svg" alt="Planet10" width="180" height="42" />
+        <img src="images/logos/planet10-logo-dark.svg" alt="Planet10 Corporate Solutions" width="180" height="42" />
       </a>
-      <button type="button" class="nav-toggle" aria-label="Open menu">☰</button>
-      <ul class="nav-links">
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <ul class="nav-links" id="site-nav">
         <li><a href="index.html">Home</a></li>
         <li class="nav-dropdown">
-          <span class="nav-dropdown-toggle">Solutions</span>
-          <div class="nav-dropdown-menu">
-            <span class="nav-dropdown-label">Products</span>
-            <a href="solutions.html#uniforms">Uniforms &amp; Workwear</a>
-            <a href="solutions.html#merchandise">Corporate Merchandise</a>
-            <a href="solutions.html#hospitality-supplies">Hospitality &amp; Institutional Supplies</a>
-            <span class="nav-dropdown-label">Workplace Services</span>
-            <a href="solutions.html#blinds">Workplace Blinds</a>
-            <a href="solutions.html#chimney">Facility Maintenance</a>
-            <a href="solutions.html#ac-services">Commercial AC Services</a>
-            <a href="solutions.html#it-assets">IT Asset Management</a>
-            <span class="nav-dropdown-label">Business Solutions</span>
-            <a href="solutions.html#sourcing">B2B Sourcing</a>
-            <a href="solutions.html#manufacturing">Custom Manufacturing</a>
+          <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="solutions-menu">Solutions</button>
+          <div class="nav-dropdown-menu" id="solutions-menu" role="menu">
+            <a role="menuitem" href="corporate-uniforms.html">Corporate Uniforms &amp; Workwear</a>
+            <a role="menuitem" href="aviation-uniforms.html">Aviation Uniforms &amp; Accessories</a>
+            <a role="menuitem" href="corporate-gifts.html">Corporate Gifts &amp; Merchandise</a>
+            <a role="menuitem" href="digital-facility-management.html">Digital Facility Management</a>
+            <a role="menuitem" href="ac-kitchen-services.html">Commercial AC &amp; Kitchen Services</a>
+            <a role="menuitem" href="event-management.html">Event Management</a>
           </div>
         </li>
         <li><a href="industries.html">Industries</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="partners.html">Our Partners</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
       </ul>
-      <a class="cta" href="contact.html">Request a Quote</a>
+      <a class="cta" href="contact.html#enquiry"><span class="cta-full">Request a Quote</span><span class="cta-short">Quote</span></a>
     </nav>
   </header>
 
   <main id="main">
     <section class="page-hero">
-      <h1>Request a <em>Quote</em></h1>
-      <p>Share your requirements and let our team propose the right solution for your business.</p>
+      <p class="kicker">Contact</p>
+      <h1>Request a Business Quote</h1>
+      <p>Tell us who you are, the industry, and which of the six solutions you need. A person at Planet10 follows up using the contact details already published here.</p>
     </section>
-
-    <div class="contact-page">
+    <div class="contact-page" id="enquiry">
       <div class="contact-form-card">
-        <h2>Tell Us About Your Requirement</h2>
-        <p class="subtitle">Fill in the details below and we'll get back to you.</p>
-        
+        <h2>Business enquiry</h2>
+        <p class="subtitle">Fields marked required are needed to understand the request.</p>
         <form action="mailto:contact@theplanet10.com" method="post" enctype="text/plain" id="enquiryForm">
           <div class="form-row">
             <div class="form-group">
               <label for="name">Name <span class="required">*</span></label>
-              <input id="name" name="name" type="text" required placeholder="Your name" />
+              <input id="name" name="Name" type="text" required autocomplete="name" placeholder="Your name" />
             </div>
             <div class="form-group">
-              <label for="company">Company / Organization <span class="required">*</span></label>
-              <input id="company" name="company" type="text" required placeholder="Company name" />
+              <label for="company">Company <span class="required">*</span></label>
+              <input id="company" name="Company" type="text" required autocomplete="organization" placeholder="Company name" />
             </div>
           </div>
-
           <div class="form-row">
             <div class="form-group">
-              <label for="email">Business Email <span class="required">*</span></label>
-              <input id="email" name="email" type="email" required placeholder="work@company.com" />
+              <label for="email">Work email <span class="required">*</span></label>
+              <input id="email" name="Work email" type="email" required autocomplete="email" placeholder="name@company.com" />
             </div>
             <div class="form-group">
               <label for="phone">Phone <span class="required">*</span></label>
-              <input id="phone" name="phone" type="tel" required placeholder="+91 98765 43210" />
+              <input id="phone" name="Phone" type="tel" required autocomplete="tel" placeholder="+91" />
             </div>
           </div>
-
           <div class="form-row">
             <div class="form-group">
-              <label for="industry">Industry</label>
-              <select id="industry" name="industry">
-                <option value="">Select your industry</option>
-                <option value="corporate">Corporate &amp; IT</option>
-                <option value="manufacturing">Manufacturing</option>
-                <option value="hospitality">Hospitality</option>
-                <option value="healthcare">Healthcare</option>
-                <option value="aviation">Aviation</option>
-                <option value="restaurants">Restaurants &amp; Commercial Kitchens</option>
-                <option value="logistics">Logistics &amp; Warehousing</option>
-                <option value="realestate">Commercial Real Estate</option>
-                <option value="retail">Retail</option>
-                <option value="construction">Construction</option>
-                <option value="other">Other</option>
+              <label for="industry">Industry <span class="required">*</span></label>
+              <select id="industry" name="Industry" required>
+                <option value="">Select an industry</option>
+                <option>Manufacturing &amp; Industrial</option>
+                <option>Aviation</option>
+                <option>Corporate Offices &amp; IT Parks</option>
+                <option>Warehousing &amp; Logistics</option>
+                <option>Hospitality</option>
+                <option>Education &amp; Institutions</option>
+                <option>Other</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="category">Requirement Category <span class="required">*</span></label>
-              <select id="category" name="category" required onchange="showCategoryFields()">
-                <option value="">Select category</option>
-                <optgroup label="Products">
-                  <option value="uniforms">Uniforms &amp; Workwear</option>
-                  <option value="merchandise">Corporate Merchandise</option>
-                  <option value="hospitality-supplies">Hospitality &amp; Institutional Supplies</option>
-                </optgroup>
-                <optgroup label="Workplace Services">
-                  <option value="blinds">Workplace Blinds</option>
-                  <option value="chimney">Chimney &amp; Facility Maintenance</option>
-                  <option value="ac-services">Commercial AC Services</option>
-                  <option value="it-assets">IT Asset Management</option>
-                </optgroup>
-                <optgroup label="Business Solutions">
-                  <option value="sourcing">B2B Sourcing &amp; Procurement</option>
-                  <option value="manufacturing">Custom Manufacturing</option>
-                  <option value="multiple">Multiple Requirements</option>
-                </optgroup>
+              <label for="solution">Solution required <span class="required">*</span></label>
+              <select id="solution" name="Solution required" required>
+                <option value="">Select a solution</option>
+                <option>Corporate Uniforms &amp; Workwear</option>
+                <option>Aviation Uniforms &amp; Accessories</option>
+                <option>Corporate Gifts &amp; Merchandise</option>
+                <option>Digital Facility Management</option>
+                <option>Commercial AC &amp; Kitchen Services</option>
+                <option>Event Management</option>
+                <option>More than one solution</option>
               </select>
             </div>
           </div>
-
-          <!-- Conditional Fields for Uniforms -->
-          <div id="uniformFields" class="category-fields" style="display:none;">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="uniformType">Uniform Type</label>
-                <select id="uniformType" name="uniformType">
-                  <option value="">Select type</option>
-                  <option value="corporate">Corporate / Office</option>
-                  <option value="industrial">Industrial / Workwear</option>
-                  <option value="hospitality">Hospitality / Hotel</option>
-                  <option value="healthcare">Healthcare / Medical</option>
-                  <option value="restaurant">Restaurant / F&amp;B</option>
-                  <option value="aviation">Aviation</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="uniformQuantity">Approximate Quantity</label>
-                <input id="uniformQuantity" name="uniformQuantity" type="text" placeholder="e.g., 50-100 employees" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="uniformBranding">Branding Requirement</label>
-              <select id="uniformBranding" name="uniformBranding">
-                <option value="">Select branding type</option>
-                <option value="embroidery">Embroidery</option>
-                <option value="printing">Screen Printing</option>
-                <option value="both">Both</option>
-                <option value="none">No branding</option>
-                <option value="not-sure">Not sure yet</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Conditional Fields for Blinds -->
-          <div id="blindsFields" class="category-fields" style="display:none;">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="blindsType">Blind Type</label>
-                <select id="blindsType" name="blindsType">
-                  <option value="">Select type</option>
-                  <option value="roller">Roller Blinds</option>
-                  <option value="vertical">Vertical Blinds</option>
-                  <option value="venetian">Venetian Blinds</option>
-                  <option value="blackout">Blackout Blinds</option>
-                  <option value="not-sure">Not sure / Need advice</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="windowCount">Number of Windows</label>
-                <input id="windowCount" name="windowCount" type="text" placeholder="e.g., 10-15 windows" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="facilityType">Facility Type</label>
-              <input id="facilityType" name="facilityType" type="text" placeholder="e.g., Office, Commercial building, Institution" />
-            </div>
-          </div>
-
-          <!-- Conditional Fields for Chimney Cleaning -->
-          <div id="chimneyFields" class="category-fields" style="display:none;">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="chimneyFacilityType">Facility Type</label>
-                <select id="chimneyFacilityType" name="chimneyFacilityType">
-                  <option value="">Select type</option>
-                  <option value="commercial-kitchen">Commercial Kitchen</option>
-                  <option value="hotel">Hotel / Resort</option>
-                  <option value="restaurant">Restaurant / Cafe</option>
-                  <option value="cafeteria">Corporate Cafeteria</option>
-                  <option value="industrial">Industrial Facility</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="chimneyCount">Number of Chimneys/Exhausts</label>
-                <input id="chimneyCount" name="chimneyCount" type="text" placeholder="e.g., 2-3 exhaust systems" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="lastCleaning">Last Cleaning Date (Approximate)</label>
-              <input id="lastCleaning" name="lastCleaning" type="text" placeholder="e.g., 6 months ago, Never cleaned" />
-            </div>
-          </div>
-
-          <!-- Conditional Fields for AC Services -->
-          <div id="acFields" class="category-fields" style="display:none;">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="acFacilityType">Facility Type</label>
-                <select id="acFacilityType" name="acFacilityType">
-                  <option value="">Select type</option>
-                  <option value="office">Office</option>
-                  <option value="commercial">Commercial Building</option>
-                  <option value="retail">Retail / Showroom</option>
-                  <option value="hotel">Hotel / Hospitality</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="acUnitCount">Number of AC Units</label>
-                <input id="acUnitCount" name="acUnitCount" type="text" placeholder="e.g., 10-20 units" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="acServiceType">Service Required</label>
-              <select id="acServiceType" name="acServiceType">
-                <option value="">Select service type</option>
-                <option value="one-time">One-time service</option>
-                <option value="amc">Annual Maintenance Contract (AMC)</option>
-                <option value="repair">Repair / Troubleshooting</option>
-                <option value="assessment">Assessment / Quotation</option>
-              </select>
-            </div>
-          </div>
-
-          <!-- Conditional Fields for IT Asset Management -->
-          <div id="itFields" class="category-fields" style="display:none;">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="deviceCount">Approximate Number of Devices</label>
-                <input id="deviceCount" name="deviceCount" type="text" placeholder="e.g., 50-100 devices" />
-              </div>
-              <div class="form-group">
-                <label for="deviceTypes">Device Categories</label>
-                <input id="deviceTypes" name="deviceTypes" type="text" placeholder="e.g., Laptops, Monitors, Accessories" />
-              </div>
-            </div>
-            <div class="form-group">
-              <label for="itServiceType">Service Required</label>
-              <select id="itServiceType" name="itServiceType">
-                <option value="">Select service type</option>
-                <option value="tracking">Asset Tracking &amp; Inventory</option>
-                <option value="tagging">Asset Tagging</option>
-                <option value="audit">IT Asset Audit</option>
-                <option value="lifecycle">Lifecycle Management</option>
-                <option value="procurement">Equipment Procurement</option>
-                <option value="multiple">Multiple Services</option>
-              </select>
-            </div>
-          </div>
-
           <div class="form-row">
             <div class="form-group">
-              <label for="quantity">Quantity / Scope</label>
-              <input id="quantity" name="quantity" type="text" placeholder="e.g., 100 pieces, 20 windows, 5 locations" />
+              <label for="quantity">Quantity or sites</label>
+              <input id="quantity" name="Quantity or sites" type="text" placeholder="People, pieces, or number of sites" />
             </div>
             <div class="form-group">
-              <label for="timeline">Expected Timeline</label>
-              <select id="timeline" name="timeline">
-                <option value="">Select timeline</option>
-                <option value="urgent">Urgent (within 1-2 weeks)</option>
-                <option value="1month">Within 1 month</option>
-                <option value="2-3months">2-3 months</option>
-                <option value="flexible">Flexible / Planning stage</option>
-              </select>
+              <label for="timeline">Timeline</label>
+              <input id="timeline" name="Timeline" type="text" placeholder="When you need a response or delivery" />
             </div>
           </div>
-
           <div class="form-group">
-            <label for="location">Delivery / Service Location</label>
-            <input id="location" name="location" type="text" placeholder="City or specific location" />
+            <label for="message">Requirement description <span class="required">*</span></label>
+            <textarea id="message" name="Requirement description" required placeholder="Describe the products, services, branding and locations involved."></textarea>
           </div>
-
-          <div class="form-group">
-            <label for="message">Requirement Details <span class="required">*</span></label>
-            <textarea id="message" name="message" required placeholder="Please describe your requirement in detail — product/service needed, specifications, customization requirements, branding needs, or any other relevant information."></textarea>
-          </div>
-
-          <button type="submit">Submit Enquiry</button>
+          <p class="form-note">Submitting opens your email application with this enquiry addressed to contact@theplanet10.com. The message is sent only if you send that email. This form is not connected to a website database or automated inbox.</p>
+          <button type="submit">Submit enquiry by email</button>
         </form>
       </div>
-
       <div class="contact-info" id="call">
-        <h2 style="margin-top:0;color:var(--primary);">Contact Information</h2>
-        <p style="color:var(--muted);">Prefer to talk directly? Reach out via phone, email, or WhatsApp.</p>
-        
-        <h3>Call Us</h3>
+        <h2>Contact information</h2>
+        <h3>Call</h3>
         <a href="tel:+919886518538">+91-9886518538</a>
-
         <h3>Email</h3>
         <a href="mailto:contact@theplanet10.com">contact@theplanet10.com</a>
         <a href="mailto:inquiryplanet10@gmail.com">inquiryplanet10@gmail.com</a>
-
         <h3>WhatsApp</h3>
         <div class="social-row">
           <a href="https://wa.me/919886518538" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
         </div>
-
         <h3>Office Address</h3>
-        <p><strong>Office Address:</strong><br>38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura, Bengaluru, Karnataka - 560047</p>
-        <p><strong>Head Office:</strong><br>B81, Bharath Nagar, 3rd Main Road,<br>BEML Nagar, KGF - 563115</p>
-
-        <h3>Business Hours</h3>
-        <p>Monday – Saturday<br>08:30 AM – 08:00 PM</p>
-
-        <p style="margin-top:1.5rem;font-size:0.9rem;color:var(--muted);">GSTIN: 29RFUPS1638C1ZK</p>
+        <p>38, 1st Floor, Ashwini Layout, 2nd Main, Ejipura, Bengaluru, Karnataka - 560047</p>
+        <h3>Head Office</h3>
+        <p>B81, Bharath Nagar, 3rd Main Road, BEML Nagar, KGF - 563115</p>
+        <h3>Business hours</h3>
+        <p>Monday – Saturday<br>08:30 – 20:00</p>
+        <p>GSTIN: 29RFUPS1638C1ZK</p>
       </div>
     </div>
   </main>
-
   <footer>
-    <p class="footer-tagline">Products · Services · Workplace Solutions</p>
+    <p class="footer-tagline">Corporate Products · Specialised Supplies · Workplace Solutions</p>
     <div class="footer-grid">
       <div>
-        <img class="footer-logo" src="images/logos/planet10-logo.svg" alt="Planet10" width="160" height="38" />
-        <p class="footer-desc">B2B solutions partner for uniforms, corporate merchandise, workplace blinds, facility maintenance, commercial AC services, IT asset management, and customized business supplies.</p>
+        <img class="footer-logo" src="images/logos/planet10-logo.svg" alt="Planet10 Corporate Solutions" width="160" height="38" />
+        <p class="footer-desc">Planet10 is a B2B corporate solutions partner for customised corporate products, specialised industry supplies and technology-enabled workplace services, coordinated with specialist partners.</p>
       </div>
       <div>
         <h4>Solutions</h4>
         <ul>
-          <li><a href="solutions.html#uniforms">Uniforms &amp; Workwear</a></li>
-          <li><a href="solutions.html#merchandise">Corporate Merchandise</a></li>
-          <li><a href="solutions.html#blinds">Workplace Blinds</a></li>
-          <li><a href="solutions.html#ac-services">Commercial AC Services</a></li>
-          <li><a href="solutions.html#chimney">Facility Maintenance</a></li>
-          <li><a href="solutions.html#it-assets">IT Asset Management</a></li>
+          <li><a href="corporate-uniforms.html">Corporate Uniforms &amp; Workwear</a></li>
+          <li><a href="aviation-uniforms.html">Aviation Uniforms &amp; Accessories</a></li>
+          <li><a href="corporate-gifts.html">Corporate Gifts &amp; Merchandise</a></li>
+          <li><a href="digital-facility-management.html">Digital Facility Management</a></li>
+          <li><a href="ac-kitchen-services.html">Commercial AC &amp; Kitchen Services</a></li>
+          <li><a href="event-management.html">Event Management</a></li>
         </ul>
       </div>
       <div>
         <h4>Industries</h4>
         <ul>
-          <li><a href="industries.html#corporate">Corporate &amp; IT</a></li>
-          <li><a href="industries.html#hospitality">Hospitality</a></li>
-          <li><a href="industries.html#healthcare">Healthcare</a></li>
-          <li><a href="industries.html#manufacturing">Manufacturing</a></li>
+          <li><a href="industries.html#manufacturing">Manufacturing &amp; Industrial</a></li>
           <li><a href="industries.html#aviation">Aviation</a></li>
-          <li><a href="industries.html">View All</a></li>
+          <li><a href="industries.html#corporate">Corporate Offices &amp; IT Parks</a></li>
+          <li><a href="industries.html#logistics">Warehousing &amp; Logistics</a></li>
+          <li><a href="industries.html#hospitality">Hospitality</a></li>
+          <li><a href="industries.html#education">Education &amp; Institutions</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html#how-we-work">How We Work</a></li>
+          <li><a href="partners.html">Our Partners</a></li>
+          <li><a href="solutions.html">All Solutions</a></li>
           <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
       <div>
@@ -404,7 +220,8 @@
         <ul>
           <li><a href="tel:+919886518538">+91-9886518538</a></li>
           <li><a href="mailto:contact@theplanet10.com">contact@theplanet10.com</a></li>
-          <li style="margin-top:0.5rem;font-size:0.85rem;opacity:0.7;">GSTIN: 29RFUPS1638C1ZK</li>
+          <li><a href="mailto:inquiryplanet10@gmail.com">inquiryplanet10@gmail.com</a></li>
+          <li>GSTIN: 29RFUPS1638C1ZK</li>
         </ul>
       </div>
     </div>
@@ -413,30 +230,7 @@
       <span>Bengaluru, India</span>
     </div>
   </footer>
-
-  <a href="https://wa.me/919886518538" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">💬</a>
-
+  <a href="https://wa.me/919886518538" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact Planet10 on WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 3h12a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H9.2L5 20.2V16H4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg></a>
   <script src="js/main.js"></script>
-  <script>
-    function showCategoryFields() {
-      var category = document.getElementById('category').value;
-      
-      document.querySelectorAll('.category-fields').forEach(function(el) {
-        el.style.display = 'none';
-      });
-      
-      if (category === 'uniforms' || category === 'merchandise') {
-        document.getElementById('uniformFields').style.display = 'block';
-      } else if (category === 'blinds') {
-        document.getElementById('blindsFields').style.display = 'block';
-      } else if (category === 'chimney') {
-        document.getElementById('chimneyFields').style.display = 'block';
-      } else if (category === 'ac-services') {
-        document.getElementById('acFields').style.display = 'block';
-      } else if (category === 'it-assets') {
-        document.getElementById('itFields').style.display = 'block';
-      }
-    }
-  </script>
 </body>
 </html>
