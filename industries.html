@@ -20,7 +20,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="images/logos/planet10-logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
-  
+  <script>
+(function () {
+  var map = {
+    "#healthcare": "industries.html",
+    "#retail": "industries.html#corporate",
+    "#realestate": "industries.html#corporate",
+    "#restaurants": "industries.html#hospitality"
+  };
+  if (map[location.hash]) location.replace(map[location.hash]);
+})();
+</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -81,10 +91,7 @@
           <a class="btn btn-primary" href="corporate-uniforms.html#industrial-workwear" style="margin-top:1rem;">Industrial workwear</a>
         </div>
         <div class="product-gallery">
-          <img src="images/industrial/site-workwear.jpg" alt="Industrial site team in workwear" loading="lazy" />
-          <img src="images/industrial/highvis-workwear.jpg" alt="High-visibility workwear for an industrial site" loading="lazy" />
-          <img src="images/industrial/safety-workwear.jpg" alt="Safety workwear with high-visibility elements" loading="lazy" />
-          <img src="images/logistics/warehouse-uniform.jpg" alt="Team polos and high-visibility vests used in an industrial setting" loading="lazy" />
+          <img src="assets/images/industries/manufacturing-workwear.webp" alt="Industrial technician in high-visibility workwear on a site" width="666" height="533" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -102,10 +109,8 @@
           </ul>
           <a class="btn btn-primary" href="aviation-uniforms.html" style="margin-top:1rem;">Aviation Uniforms &amp; Accessories</a>
         </div>
-        <div class="product-gallery product-gallery--contain">
-          <img src="images/aviation/aviation-pilot.png" alt="Aviation uniform with epaulettes" loading="lazy" />
-          <img src="images/aviation/aviation.png" alt="Cabin crew uniform reference" loading="lazy" />
-          <img src="images/aviation/aviation-g.png" alt="Ground staff aviation uniform reference" loading="lazy" />
+        <div class="product-gallery">
+          <img src="assets/images/aviation/epaulettes-rank-stripes.webp" alt="Close-up of aviation epaulettes with rank stripes and a wing badge" width="900" height="372" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -115,7 +120,7 @@
         <div>
           <p class="section-kicker">03</p>
           <h2>Corporate Offices &amp; IT Parks</h2>
-          <p>Office programmes usually combine formal or polo uniforms, gifts, QR-based facility management, commercial AC and corporate events. Industrial high-visibility workwear is not the default for this industry.</p>
+          <p>Office programmes usually combine formal or polo uniforms, gifts, QR-based facility management, commercial AC and corporate events.</p>
           <ul class="feature-list">
             <li>Corporate formal shirts, trousers, polos and jackets</li>
             <li>Employee welcome kits and client gifts</li>
@@ -130,10 +135,7 @@
           </div>
         </div>
         <div class="product-gallery">
-          <img src="images/corporate/office-staff.jpg" alt="Office team in coordinated corporate attire" loading="lazy" />
-          <img src="images/corporate/dress-shirts.jpg" alt="Corporate dress shirts for an office uniform programme" loading="lazy" />
-          <img src="images/planet10-assets/planet10-welcome-kit.png" alt="Corporate welcome kit for an office onboarding programme" loading="lazy" />
-          <img src="images/services/commercial-ac.jpg" alt="Commercial air-conditioning service in an office meeting room" loading="lazy" />
+          <img src="assets/images/industries/corporate-shirts.webp" alt="Corporate dress shirts for an office uniform programme" width="1080" height="864" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -143,7 +145,7 @@
         <div>
           <p class="section-kicker">04</p>
           <h2>Warehousing &amp; Logistics</h2>
-          <p>The relevant supply is team workwear for warehouses, delivery roles and site staff. Aviation accessories and corporate event production are not part of a standard logistics brief.</p>
+          <p>The relevant supply is team workwear for warehouses, delivery roles and site staff, with branded merchandise when a staff programme asks for it.</p>
           <ul class="feature-list">
             <li>Warehouse and delivery team uniforms</li>
             <li>High-visibility clothing when the client specifies it</li>
@@ -153,9 +155,7 @@
           <a class="btn btn-primary" href="corporate-uniforms.html#industrial-workwear" style="margin-top:1rem;">Workwear range</a>
         </div>
         <div class="product-gallery">
-          <img src="images/logistics/warehouse-uniform.jpg" alt="Warehouse team in work polos and safety vests" loading="lazy" />
-          <img src="images/logistics/warehouse-staff.jpg" alt="Warehouse staff in team workwear" loading="lazy" />
-          <img src="images/logistics/delivery-uniform.jpg" alt="Delivery staff beside a vehicle in team workwear" loading="lazy" />
+          <img src="assets/images/industries/logistics-workwear.webp" alt="Warehouse team wearing navy workwear and high-visibility vests" width="1080" height="864" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -165,7 +165,7 @@
         <div>
           <p class="section-kicker">05</p>
           <h2>Hospitality</h2>
-          <p>Hospitality support covers service uniforms and, where the property has the equipment, commercial kitchen and air-conditioning coordination. Planet10 does not supply hospital bedsheets or healthcare linen.</p>
+          <p>Hospitality support covers service uniforms and, where the property needs it, commercial kitchen and air-conditioning coordination.</p>
           <ul class="feature-list">
             <li>Housekeeping uniforms</li>
             <li>Front office and service uniforms</li>
@@ -178,10 +178,8 @@
           </div>
         </div>
         <div class="product-gallery">
-          <img src="images/hotel/front-desk-uniform.jpg" alt="Hotel front desk uniform" loading="lazy" />
-          <img src="images/hotel/housekeeping-uniform.jpg" alt="Housekeeping uniform in a hotel corridor" loading="lazy" />
-          <img src="images/hotel/chef-coats.jpg" alt="Chef coats for a hospitality kitchen team" loading="lazy" />
-          <img src="images/services/kitchen-exhaust.jpg" alt="Commercial kitchen equipment in a professional kitchen" loading="lazy" />
+          <img src="assets/images/industries/hospitality-front-office.webp" alt="Front-office uniform at a hotel reception desk" width="691" height="864" loading="lazy" decoding="async" />
+          <img src="assets/images/industries/hospitality-kitchen.webp" alt="White and black chef coats for a hospitality kitchen team" width="1080" height="864" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -191,7 +189,7 @@
         <div>
           <p class="section-kicker">06</p>
           <h2>Education &amp; Institutions</h2>
-          <p>For campuses and institutions, Planet10 can scope staff corporate wear, event support and facility coordination. This is not a student school-uniform programme, and it is not a linen supply contract.</p>
+          <p>For campuses and institutions, Planet10 can scope staff corporate wear, recognition gifts, campus events and facility coordination.</p>
           <ul class="feature-list">
             <li>Staff shirts, polos and jackets where the institution specifies them</li>
             <li>Corporate gifts and recognition merchandise for staff</li>
@@ -205,22 +203,12 @@
           </div>
         </div>
         <div class="muted-panel">
-          <h3>Photography still required</h3>
-          <p>A campus photograph is not in the current Planet10 library, so this section is presented without a substitute image. The services above are the ones that can be scoped for an institution.</p>
+          <h3>What can be scoped</h3>
+          <p>Staff wear, gifts, events, facility reporting and commercial AC can be quoted against the institution’s brief.</p>
         </div>
       </div>
     </section>
 
-    <div class="legacy-wrap">
-      <div class="legacy-note">
-        <h2>Categories no longer listed</h2>
-        <span id="healthcare"></span>
-        <span id="retail"></span>
-        <span id="restaurants"></span>
-        <span id="realestate"></span>
-        <p>Healthcare is not a standalone industry. Planet10 is not currently supplying hospital bedsheets or healthcare linen. Retail store programmes, restaurant groups and commercial real-estate portfolios are not separate categories. A restaurant or property team that needs hospitality uniforms, kitchen services or office facility management can use the hospitality or corporate office sections above.</p>
-      </div>
-    </div>
   </main>
   <footer>
     <p class="footer-tagline">Corporate Products · Specialised Supplies · Workplace Solutions</p>
@@ -267,7 +255,6 @@
         <ul>
           <li><a href="tel:+919886518538">+91-9886518538</a></li>
           <li><a href="mailto:contact@theplanet10.com">contact@theplanet10.com</a></li>
-          <li><a href="mailto:inquiryplanet10@gmail.com">inquiryplanet10@gmail.com</a></li>
           <li>GSTIN: 29RFUPS1638C1ZK</li>
         </ul>
       </div>

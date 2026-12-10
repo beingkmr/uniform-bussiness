@@ -136,19 +136,101 @@
               </select>
             </div>
           </div>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="quantity">Quantity or sites</label>
-              <input id="quantity" name="Quantity or sites" type="text" placeholder="People, pieces, or number of sites" />
-            </div>
-            <div class="form-group">
-              <label for="timeline">Timeline</label>
-              <input id="timeline" name="Timeline" type="text" placeholder="When you need a response or delivery" />
-            </div>
-          </div>
           <div class="form-group">
             <label for="message">Requirement description <span class="required">*</span></label>
             <textarea id="message" name="Requirement description" required placeholder="Describe the products, services, branding and locations involved."></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="quantity">Approximate quantity or scope</label>
+              <input id="quantity" name="Approximate quantity or scope" type="text" placeholder="People, pieces, sites or headcount" />
+            </div>
+            <div class="form-group">
+              <label for="location">Location</label>
+              <input id="location" name="Location" type="text" autocomplete="address-level2" placeholder="City or sites" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="timeline">Expected timeline</label>
+            <input id="timeline" name="Expected timeline" type="text" placeholder="When you need a response or delivery" />
+          </div>
+          <div class="conditional-block" data-solution="Corporate Uniforms &amp; Workwear">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="uniform-roles">Roles or departments</label>
+                <input id="uniform-roles" name="Roles or departments" type="text" placeholder="Front office, housekeeping, technicians" />
+              </div>
+              <div class="form-group">
+                <label for="branding-method">Branding method</label>
+                <select id="branding-method" name="Branding method">
+                  <option value="">Select if known</option>
+                  <option>Embroidery</option>
+                  <option>Printing</option>
+                  <option>Embroidery and printing</option>
+                  <option>Not yet decided</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="conditional-block" data-solution="Aviation Uniforms &amp; Accessories">
+            <div class="form-group">
+              <label for="aviation-scope">Aviation scope</label>
+              <select id="aviation-scope" name="Aviation scope">
+                <option value="">Select if known</option>
+                <option>Cabin crew or ground staff uniforms</option>
+                <option>Epaulettes, badges and insignia</option>
+                <option>Aviation-related gifts</option>
+                <option>Uniforms and accessories together</option>
+              </select>
+            </div>
+          </div>
+          <div class="conditional-block" data-solution="Corporate Gifts &amp; Merchandise">
+            <div class="form-group">
+              <label for="gift-type">Gift programme</label>
+              <select id="gift-type" name="Gift programme">
+                <option value="">Select if known</option>
+                <option>Welcome kits</option>
+                <option>Gift hampers</option>
+                <option>Notebooks, bottles and accessories</option>
+                <option>Customised apparel</option>
+                <option>Employee recognition or promotional merchandise</option>
+              </select>
+            </div>
+          </div>
+          <div class="conditional-block" data-solution="Digital Facility Management">
+            <div class="form-group">
+              <label for="facility-sites">Sites or facility points</label>
+              <input id="facility-sites" name="Sites or facility points" type="text" placeholder="Buildings, floors or approximate points to tag" />
+            </div>
+          </div>
+          <div class="conditional-block" data-solution="Commercial AC &amp; Kitchen Services">
+            <div class="form-group">
+              <label for="ac-focus">Service focus</label>
+              <select id="ac-focus" name="Service focus">
+                <option value="">Select if known</option>
+                <option>Commercial air-conditioning</option>
+                <option>Commercial kitchen equipment</option>
+                <option>Kitchen exhaust and ventilation</option>
+                <option>Air-conditioning and kitchen together</option>
+              </select>
+            </div>
+          </div>
+          <div class="conditional-block" data-solution="Event Management">
+            <div class="form-group">
+              <label for="event-type">Event type</label>
+              <select id="event-type" name="Event type">
+                <option value="">Select if known</option>
+                <option>Conference or seminar</option>
+                <option>Product launch</option>
+                <option>Exhibition or trade show</option>
+                <option>Annual day or employee engagement</option>
+                <option>Audio-visual production</option>
+                <option>More than one format</option>
+              </select>
+            </div>
+          </div>
+          <div class="conditional-block" data-solution="More than one solution">
+            <p class="form-note">Name each solution in the description, with the quantity and location that applies to it.</p>
           </div>
           <p class="form-note">Submitting opens your email application with this enquiry addressed to contact@theplanet10.com. The message is sent only if you send that email. This form is not connected to a website database or automated inbox.</p>
           <button type="submit">Submit enquiry by email</button>
@@ -160,7 +242,6 @@
         <a href="tel:+919886518538">+91-9886518538</a>
         <h3>Email</h3>
         <a href="mailto:contact@theplanet10.com">contact@theplanet10.com</a>
-        <a href="mailto:inquiryplanet10@gmail.com">inquiryplanet10@gmail.com</a>
         <h3>WhatsApp</h3>
         <div class="social-row">
           <a href="https://wa.me/919886518538" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
@@ -220,7 +301,6 @@
         <ul>
           <li><a href="tel:+919886518538">+91-9886518538</a></li>
           <li><a href="mailto:contact@theplanet10.com">contact@theplanet10.com</a></li>
-          <li><a href="mailto:inquiryplanet10@gmail.com">inquiryplanet10@gmail.com</a></li>
           <li>GSTIN: 29RFUPS1638C1ZK</li>
         </ul>
       </div>
