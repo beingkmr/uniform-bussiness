@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="wfTitle wfDesc">
+  <title id="wfTitle">Illustrative facility reporting workflow</title>
+  <desc id="wfDesc">A diagram of a tagged facility point, a phone scan, a work ticket, assignment and SLA monitoring. It is an illustration, not a software screenshot.</desc>
+  <rect width="1200" height="675" fill="#f4f7fb"/>
+  <text x="48" y="58" fill="#0f172a" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">How a facility point is reported</text>
+  <text x="48" y="92" fill="#64748b" font-family="Inter, Arial, sans-serif" font-size="16">Illustrative workflow. This is not a screenshot of a software product.</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="48" y="150" width="200" height="220" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="78" y="190" width="140" height="100" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+    <path d="M100 214h28v28h-28zm40 0h28v28h-28zM100 250h28v20h-28zm36 0h8v8h-8zm16 0h20v8h-20z" fill="#0f172a"/>
+    <text x="148" y="330" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">1. Tag</text>
+    <text x="148" y="354" text-anchor="middle" fill="#64748b" font-size="13">QR label on a point</text>
+    <path d="M260 250h36" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="308" y="150" width="200" height="220" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="368" y="188" width="80" height="140" rx="12" fill="#0f172a"/>
+    <rect x="376" y="204" width="64" height="100" rx="4" fill="#ffffff"/>
+    <rect x="388" y="248" width="40" height="40" fill="none" stroke="#2563eb" stroke-width="3"/>
+    <text x="408" y="330" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">2. Scan</text>
+    <text x="408" y="354" text-anchor="middle" fill="#64748b" font-size="13">Employee uses a phone</text>
+    <path d="M520 250h36" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="568" y="150" width="200" height="220" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <rect x="598" y="190" width="140" height="100" rx="8" fill="#ffffff" stroke="#0f172a"/>
+    <path d="M616 214h104M616 236h80M616 258h92" stroke="#94a3b8" stroke-width="4"/>
+    <text x="668" y="330" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">3. Ticket</text>
+    <text x="668" y="354" text-anchor="middle" fill="#64748b" font-size="13">Work order created</text>
+    <path d="M780 250h36" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="828" y="150" width="324" height="220" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="900" cy="236" r="28" fill="#2563eb"/>
+    <path d="M888 236l8 8 16-18" fill="none" stroke="#ffffff" stroke-width="3"/>
+    <text x="990" y="228" fill="#0f172a" font-size="16" font-weight="700">4. Assign</text>
+    <text x="990" y="252" fill="#64748b" font-size="13">Technician receives it</text>
+    <rect x="868" y="286" width="250" height="14" rx="7" fill="#e2e8f0"/>
+    <rect x="868" y="286" width="150" height="14" rx="7" fill="#2563eb"/>
+    <text x="993" y="324" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">5. SLA</text>
+    <text x="993" y="348" text-anchor="middle" fill="#64748b" font-size="13">Agreed timeline is watched</text>
+  </g>
+  <text x="48" y="430" fill="#0f172a" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">What the partner software is configured to do</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#334155">
+    <rect x="48" y="456" width="250" height="64" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="72" y="494">Map the point to a location</text>
+    <rect x="322" y="456" width="270" height="64" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="346" y="494">Escalate if the SLA is missed</text>
+    <rect x="616" y="456" width="250" height="64" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="640" y="494">Record the resolution</text>
+    <rect x="890" y="456" width="262" height="64" rx="12" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="914" y="494">Share an operational report</text>
+  </g>
+  <text x="48" y="620" fill="#64748b" font-family="Inter, Arial, sans-serif" font-size="15">Planet10 coordinates the requirement and implementation with specialist software partners.</text>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0l8 4-8 4z" fill="#2563eb"/>
+    </marker>
+  </defs>
+</svg>
