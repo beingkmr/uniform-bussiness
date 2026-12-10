@@ -3,357 +3,147 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Solutions | Planet10 Corporate Products, Procurement &amp; Workplace Solutions</title>
-  <meta name="description" content="Planet10 supplies corporate products and coordinates workplace services through specialist partners. Procurement covers requirements, vendors, specifications, quotations and delivery." />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <title>Solutions | Planet10 Corporate Solutions</title>
+  <meta name="description" content="Planet10 solutions: corporate uniform suppliers, aviation uniforms, customised corporate gifts, QR-based facility management, commercial AC maintenance and corporate event management." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Planet10" />
   <link rel="canonical" href="https://theplanet10.com/solutions.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Planet10" />
+  <meta property="og:title" content="Solutions | Planet10 Corporate Solutions" />
+  <meta property="og:description" content="Planet10 solutions: corporate uniform suppliers, aviation uniforms, customised corporate gifts, QR-based facility management, commercial AC maintenance and corporate event management." />
+  <meta property="og:url" content="https://theplanet10.com/solutions.html" />
+  <meta property="og:image" content="https://theplanet10.com/images/logos/planet10-brand.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="images/logos/planet10-logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="css/styles.css" />
+  <script>
+(function () {
+  var map = {
+    "#uniforms": "corporate-uniforms.html",
+    "#apparel": "corporate-gifts.html",
+    "#merchandise": "corporate-gifts.html",
+    "#hospitality-supplies": "industries.html#hospitality",
+    "#ac-services": "ac-kitchen-services.html",
+    "#chimney": "ac-kitchen-services.html",
+    "#events": "event-management.html",
+    "#sourcing": "partners.html",
+    "#manufacturing": "industries.html#manufacturing"
+  };
+  if (map[location.hash]) location.replace(map[location.hash]);
+})();
+</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <div class="top-bar">
     <span>Monday – Saturday · 08:30 – 20:00</span>
     <div class="top-bar-phones">
       <a href="tel:+919886518538">+91-9886518538</a>
     </div>
   </div>
-
   <header>
-    <nav>
+    <nav aria-label="Primary">
       <a class="logo" href="index.html">
-        <img src="images/logos/planet10-logo-dark.svg" alt="Planet10" width="180" height="42" />
+        <img src="images/logos/planet10-logo-dark.svg" alt="Planet10 Corporate Solutions" width="180" height="42" />
       </a>
-      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
-      <ul class="nav-links">
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <ul class="nav-links" id="site-nav">
         <li><a href="index.html">Home</a></li>
         <li class="nav-dropdown">
-          <span class="nav-dropdown-toggle active">Solutions</span>
-          <div class="nav-dropdown-menu">
-            <span class="nav-dropdown-label">Corporate Products</span>
-            <a href="#uniforms">Uniforms &amp; Workwear</a>
-            <a href="#apparel">Corporate Merchandise</a>
-            <a href="#merchandise">Welcome Kits &amp; Corporate Gifts</a>
-            <a href="#hospitality-supplies">Hospitality &amp; Institutional Supplies</a>
-            <span class="nav-dropdown-label">Workplace Solutions</span>
-            <a href="#blinds">Workplace Blinds</a>
-            <a href="#ac-services">Commercial AC Services</a>
-            <a href="#chimney">Facility Services Coordination</a>
-            <a href="#events">Event Management</a>
-            <a href="#it-assets">IT Asset Management</a>
-            <span class="nav-dropdown-label">B2B Sourcing &amp; Procurement</span>
-            <a href="#sourcing">Procurement Support</a>
+          <button type="button" class="nav-dropdown-toggle active" aria-expanded="false" aria-haspopup="true" aria-controls="solutions-menu">Solutions</button>
+          <div class="nav-dropdown-menu" id="solutions-menu" role="menu">
+            <a role="menuitem" href="corporate-uniforms.html">Corporate Uniforms &amp; Workwear</a>
+            <a role="menuitem" href="aviation-uniforms.html">Aviation Uniforms &amp; Accessories</a>
+            <a role="menuitem" href="corporate-gifts.html">Corporate Gifts &amp; Merchandise</a>
+            <a role="menuitem" href="digital-facility-management.html">Digital Facility Management</a>
+            <a role="menuitem" href="ac-kitchen-services.html">Commercial AC &amp; Kitchen Services</a>
+            <a role="menuitem" href="event-management.html">Event Management</a>
           </div>
         </li>
         <li><a href="industries.html">Industries</a></li>
-        <li><a href="about.html#how-we-work">How We Work</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="partners.html">Our Partners</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-      <a class="cta" href="contact.html">Request a Quote</a>
+      <a class="cta" href="contact.html#enquiry"><span class="cta-full">Request a Quote</span><span class="cta-short">Quote</span></a>
     </nav>
   </header>
 
   <main id="main">
     <section class="page-hero">
-      <h1>Our <em>Solutions</em></h1>
-      <p>Corporate products Planet10 supplies, workplace services coordinated through specialist partners, and procurement handled from one point of contact.</p>
+      <p class="kicker">Planet10 Corporate Solutions</p>
+      <h1>Our Solutions</h1>
+      <p>Customised corporate products, specialised industry supplies and workplace services coordinated with specialist partners.</p>
+      <div class="hero-actions">
+        <a class="btn btn-white" href="contact.html#enquiry">Request a Business Quote</a>
+        <a class="btn btn-outline" href="industries.html">Industries we support</a>
+      </div>
     </section>
-
     <section class="section">
       <div class="section-intro">
-        <p class="section-kicker">At a Glance</p>
-        <h2>What Planet10 Offers</h2>
-        <p>Products are sourced and supplied by Planet10. Workplace services are coordinated by Planet10 and carried out by specialist partners where required.</p>
+        <p class="section-kicker">Portfolio</p>
+        <h2>What organisations can source through Planet10</h2>
+        <p>Choose a solution to see the scope, how customisation works, and whether Planet10 supplies the product or coordinates a specialist partner.</p>
       </div>
-      <div class="offer-grid">
-        <a class="offer-card" href="#uniforms">
-          <img src="images/corporate/uniform-flatlay.jpg" alt="Corporate office uniform set">
-          <div class="offer-card-body">
-            <h3>Uniforms &amp; Workwear</h3>
-            <p>Office wear and team uniforms supplied to your brand standards</p>
-          </div>
-        </a>
-        <a class="offer-card" href="#apparel">
-          <img src="images/corporate/team-polos.jpg" alt="Office team wearing branded corporate polos">
-          <div class="offer-card-body">
-            <h3>Corporate Merchandise</h3>
-            <p>Branded apparel and business merchandise</p>
-          </div>
-        </a>
-        <a class="offer-card" href="#merchandise">
-          <img src="images/corporate-gifts/display/welcome-kit-full.jpg" alt="Employee welcome kit with notebook, mug, and tote">
-          <div class="offer-card-body">
-            <h3>Welcome Kits &amp; Corporate Gifts</h3>
-            <p>Onboarding kits and corporate gifts</p>
-          </div>
-        </a>
-        <a class="offer-card" href="#hospitality-supplies">
-          <img src="images/hotel/linen.jpg" alt="Hotel linen and towels">
-          <div class="offer-card-body">
-            <h3>Hospitality &amp; Institutional Supplies</h3>
-            <p>Linen and supplies for hotels, hospitals, and campuses</p>
-          </div>
-        </a>
-        <a class="offer-card" href="#blinds">
-          <img src="images/corporate/office-blinds.jpg" alt="Office meeting room with roller blinds">
-          <div class="offer-card-body">
-            <h3>Workplace Solutions</h3>
-            <p>Blinds, AC, facilities, events, and IT coordination through partners</p>
-          </div>
-        </a>
-        <a class="offer-card" href="#sourcing">
-          <img src="images/corporate/office-staff.jpg" alt="Corporate team wearing office uniforms in a workplace">
-          <div class="offer-card-body">
-            <h3>B2B Sourcing &amp; Procurement</h3>
-            <p>Requirements, vendors, specifications, quotations, and delivery</p>
-          </div>
-        </a>
+      <div class="solutions-grid">
+        <a class="solution-card" href="corporate-uniforms.html"><h3>Corporate Uniforms &amp; Workwear</h3><p>Formal shirts and trousers, polos, jackets, housekeeping, technician and industrial workwear, with embroidery, printing and colour programmes.</p></a>
+        <a class="solution-card" href="aviation-uniforms.html"><h3>Aviation Uniforms &amp; Accessories</h3><p>Aviation apparel, cabin crew and ground staff wear, epaulettes, badges and aviation-related gifts.</p></a>
+        <a class="solution-card" href="corporate-gifts.html"><h3>Corporate Gifts &amp; Merchandise</h3><p>Welcome kits, hampers, promotional merchandise and recognition gifts for bulk branded programmes.</p></a>
+        <a class="solution-card" href="digital-facility-management.html"><h3>Digital Facility Management</h3><p>QR and RFID tagging, ticket creation, assignment, SLA monitoring and escalation through software partners.</p></a>
+        <a class="solution-card" href="ac-kitchen-services.html"><h3>Commercial AC &amp; Kitchen Services</h3><p>Commercial air-conditioning and kitchen equipment services, delivered by specialist vendors.</p></a>
+        <a class="solution-card" href="event-management.html"><h3>Event Management</h3><p>Conferences, launches, exhibitions and employee events, coordinated with event vendors.</p></a>
       </div>
     </section>
-
-    <section id="uniforms" class="category-block">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Corporate Products</p>
-          <h2>Uniforms &amp; Workwear</h2>
-          <p>Office-ready uniforms supplied for corporate teams — shirts, blazers, polos, and outerwear to your brand standards.</p>
-          <ul class="feature-list">
-            <li>Office shirts, blazers, and trousers</li>
-            <li>Branded polos for teams and events</li>
-            <li>Corporate jackets and outerwear</li>
-            <li>Sizing coordinated to the team requirement</li>
-          </ul>
-          <a class="btn btn-primary" href="product.html#corporate" style="margin-top:1.5rem;">View Uniform Collections</a>
-        </div>
-        <div class="product-gallery product-gallery--contain">
-          <img src="images/corporate/uniform-flatlay.jpg" alt="Navy corporate blazer, shirt, tie, and trousers" loading="lazy" />
-          <img src="images/corporate/dress-shirts.jpg" alt="Corporate dress shirts in white, blue, and gray" loading="lazy" />
-          <img src="images/corporate/polo-navy.jpg" alt="Navy branded corporate polo" loading="lazy" />
-          <img src="images/corporate/office-staff.jpg" alt="Corporate team in matching office uniforms" loading="lazy" />
-        </div>
+    <div class="legacy-wrap">
+      <div class="legacy-note">
+        <h2 id="previous-offerings">Earlier listings</h2>
+        <span id="blinds"></span>
+        <span id="it-assets"></span>
+        <p>IT asset management, workplace blinds, and healthcare linen or hospital bedsheets are not part of the current Planet10 portfolio. Current solutions are listed above. Older links to commercial AC, kitchen support and events now open the dedicated pages.</p>
       </div>
-    </section>
-
-    <section id="apparel" class="category-block reverse">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Corporate Products</p>
-          <h2>Corporate Merchandise</h2>
-          <p>Branded apparel and business merchandise supplied for teams and workplaces. Printing and embroidery are coordinated to the agreed specification.</p>
-          <ul class="feature-list">
-            <li>Branded polos and dress shirts</li>
-            <li>Team and event apparel</li>
-            <li>Logo printing and embroidery</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery product-gallery--contain">
-          <img src="images/corporate/polo-navy.jpg" alt="Navy corporate polo with embroidered mark" loading="lazy" />
-          <img src="images/corporate/team-polos.jpg" alt="Office team wearing matching corporate polos" loading="lazy" />
-          <img src="images/corporate/dress-shirts.jpg" alt="Corporate dress shirt collection" loading="lazy" />
-          <img src="images/uniforms/jackets/clean/jacket-lineup-display.jpg" alt="Corporate jacket colors black, olive, and navy" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="merchandise" class="category-block">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Corporate Products</p>
-          <h2>Employee Welcome Kits &amp; Corporate Gifts</h2>
-          <p>Onboarding kits and corporate gifts supplied for employees and clients. Gift sets and hampers sit in this category only.</p>
-          <ul class="feature-list">
-            <li>Employee welcome and onboarding kits</li>
-            <li>Corporate gift sets and hampers</li>
-            <li>Branded items for employee and client gifting</li>
-            <li>Event gifting, supplied to the agreed brief</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery product-gallery--contain">
-          <img src="images/corporate-gifts/display/welcome-kit-full.jpg" alt="Employee welcome kit with apparel and accessories" loading="lazy" />
-          <img src="images/corporate-gifts/display/gift-hamper-full.jpg" alt="Corporate gift hamper" loading="lazy" />
-          <img src="images/uniforms/jackets/softshell-model.jpg" alt="Branded corporate softshell jacket" loading="lazy" />
-          <img src="images/uniforms/jackets/clean/jacket-lineup-display.jpg" alt="Corporate jacket colors black olive navy" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="hospitality-supplies" class="category-block reverse">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Corporate Products</p>
-          <h2>Hospitality &amp; Institutional Supplies</h2>
-          <p>Linen and institutional supplies sourced for hotels, hospitals, and commercial properties.</p>
-          <ul class="feature-list">
-            <li>Bedsheets and towels</li>
-            <li>Hotel and hospital linen</li>
-            <li>Institutional supply programs</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery">
-          <img src="images/hotel/linen.jpg" alt="Stacked hotel towels and bed linen" loading="lazy" />
-          <img src="images/hotel/housekeeping-uniform.jpg" alt="Hotel housekeeping cart stocked with towels" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="blinds" class="category-block">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Workplace Solutions</p>
-          <h2>Workplace Blinds</h2>
-          <p>Office and commercial blinds coordinated through specialist partners. Planet10 manages the requirement and communication. Partners measure, supply, and install where required.</p>
-          <ul class="feature-list">
-            <li>Roller and vertical blinds</li>
-            <li>Blackout and sun-control options</li>
-            <li>Installation coordinated through specialist partners</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery">
-          <img src="images/corporate/office-blinds.jpg" alt="Corporate meeting room with roller blinds" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="ac-services" class="category-block reverse">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Workplace Solutions</p>
-          <h2>Commercial AC Services</h2>
-          <p>AC maintenance for offices and commercial buildings, coordinated through specialist partners. Planet10 manages the requirement and communication.</p>
-          <ul class="feature-list">
-            <li>Preventive maintenance coordination</li>
-            <li>Cleaning and inspection through specialist partners</li>
-            <li>Service follow-up with the customer</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery">
-          <img src="images/services/commercial-ac.jpg" alt="Technician servicing a ceiling cassette air conditioner" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="chimney" class="category-block">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Workplace Solutions</p>
-          <h2>Facility Services Coordination</h2>
-          <p>Kitchen exhaust and facility maintenance coordinated through specialist partners. Planet10 manages the requirement and customer communication.</p>
-          <ul class="feature-list">
-            <li>Kitchen exhaust cleaning coordination</li>
-            <li>Hotel and restaurant chimney service through partners</li>
-            <li>Scheduled maintenance follow-up</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery">
-          <img src="images/services/kitchen-exhaust.jpg" alt="Commercial kitchen exhaust hood and range" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="events" class="category-block reverse">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Workplace Solutions</p>
-          <h2>Event Management</h2>
-          <p>Corporate events and team programs coordinated through specialist partners. Planet10 manages the requirement and communication.</p>
-          <ul class="feature-list">
-            <li>Corporate conferences and meetings</li>
-            <li>Team events and offsites</li>
-            <li>Event apparel and merchandise, supplied separately where required</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Plan an Event</a>
-        </div>
-        <div class="product-gallery">
-          <img src="images/events/conference-event.jpg" alt="Corporate conference venue setup" loading="lazy" />
-          <img src="images/events/meeting-hall.jpg" alt="Corporate meeting hall ready for events" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="it-assets" class="category-block">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">Workplace Solutions</p>
-          <h2>IT Asset Management</h2>
-          <p>Equipment records, allocation, and lifecycle coordination. Planet10 manages the requirement and follow-up.</p>
-          <ul class="feature-list">
-            <li>Inventory and tagging coordination</li>
-            <li>Allocation tracking</li>
-            <li>Lifecycle coordination</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Request a Quote</a>
-        </div>
-        <div class="product-gallery">
-          <img src="images/services/it-asset-management.jpg" alt="IT asset inventory with tagged laptops and scanners" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="sourcing" class="category-block reverse">
-      <div class="category-inner">
-        <div>
-          <p class="section-kicker">B2B Sourcing &amp; Procurement</p>
-          <h2>B2B Sourcing &amp; Procurement</h2>
-          <p>Planet10 documents the requirement, identifies suitable vendors, coordinates specifications and quotations, follows up commercially, and coordinates delivery and customer communication. Where a service needs specialist execution, a partner carries out that work.</p>
-          <ul class="feature-list">
-            <li>Requirement documentation</li>
-            <li>Vendor identification</li>
-            <li>Specification coordination</li>
-            <li>Quotation and commercial follow-up</li>
-            <li>Delivery coordination</li>
-            <li>Customer communication</li>
-          </ul>
-          <a class="btn btn-primary" href="contact.html" style="margin-top:1.5rem;">Discuss Requirements</a>
-        </div>
-        <div class="product-gallery product-gallery--contain">
-          <img src="images/corporate/uniform-flatlay.jpg" alt="Navy corporate blazer, shirt, tie, and trousers" loading="lazy" />
-          <img src="images/corporate/team-polos.jpg" alt="Office team wearing matching corporate polos" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-banner">
-      <h2>Ready to discuss your requirements?</h2>
-      <p>Share what you need. Planet10 will keep the next step clear and focused.</p>
-      <a class="btn btn-white" href="contact.html">Request a Quote</a>
-      <a class="btn btn-outline" href="tel:+919886518538">Call +91-9886518538</a>
-    </section>
+    </div>
   </main>
-
   <footer>
-    <p class="footer-tagline">Corporate Products · Workplace Solutions · Procurement</p>
+    <p class="footer-tagline">Corporate Products · Specialised Supplies · Workplace Solutions</p>
     <div class="footer-grid">
       <div>
-        <img class="footer-logo" src="images/logos/planet10-logo.svg" alt="Planet10" width="160" height="38" />
-        <p class="footer-desc">B2B partner for corporate products, procurement, and workplace solutions. Products are supplied by Planet10. Specialist partners carry out services where required.</p>
+        <img class="footer-logo" src="images/logos/planet10-logo.svg" alt="Planet10 Corporate Solutions" width="160" height="38" />
+        <p class="footer-desc">Planet10 is a B2B corporate solutions partner for customised corporate products, specialised industry supplies and technology-enabled workplace services, coordinated with specialist partners.</p>
       </div>
       <div>
         <h4>Solutions</h4>
         <ul>
-          <li><a href="#uniforms">Uniforms &amp; Workwear</a></li>
-          <li><a href="#apparel">Corporate Merchandise</a></li>
-          <li><a href="#merchandise">Welcome Kits &amp; Corporate Gifts</a></li>
-          <li><a href="#hospitality-supplies">Hospitality &amp; Institutional Supplies</a></li>
-          <li><a href="#sourcing">B2B Sourcing &amp; Procurement</a></li>
+          <li><a href="corporate-uniforms.html">Corporate Uniforms &amp; Workwear</a></li>
+          <li><a href="aviation-uniforms.html">Aviation Uniforms &amp; Accessories</a></li>
+          <li><a href="corporate-gifts.html">Corporate Gifts &amp; Merchandise</a></li>
+          <li><a href="digital-facility-management.html">Digital Facility Management</a></li>
+          <li><a href="ac-kitchen-services.html">Commercial AC &amp; Kitchen Services</a></li>
+          <li><a href="event-management.html">Event Management</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="industries.html#manufacturing">Manufacturing &amp; Industrial</a></li>
+          <li><a href="industries.html#aviation">Aviation</a></li>
+          <li><a href="industries.html#corporate">Corporate Offices &amp; IT Parks</a></li>
+          <li><a href="industries.html#logistics">Warehousing &amp; Logistics</a></li>
+          <li><a href="industries.html#hospitality">Hospitality</a></li>
+          <li><a href="industries.html#education">Education &amp; Institutions</a></li>
         </ul>
       </div>
       <div>
         <h4>Company</h4>
         <ul>
-          <li><a href="about.html">About</a></li>
+          <li><a href="about.html">About Us</a></li>
           <li><a href="about.html#how-we-work">How We Work</a></li>
-          <li><a href="industries.html">Industries</a></li>
+          <li><a href="partners.html">Our Partners</a></li>
+          <li><a href="solutions.html">All Solutions</a></li>
+          <li><a href="clients.html">Clients</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -362,16 +152,17 @@
         <ul>
           <li><a href="tel:+919886518538">+91-9886518538</a></li>
           <li><a href="mailto:contact@theplanet10.com">contact@theplanet10.com</a></li>
+          <li><a href="mailto:inquiryplanet10@gmail.com">inquiryplanet10@gmail.com</a></li>
           <li>GSTIN: 29RFUPS1638C1ZK</li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2024 Planet10. All rights reserved.</span>
+      <span>© <span id="currentYear"></span> Planet10. All rights reserved.</span>
       <span>Bengaluru, India</span>
     </div>
   </footer>
-
+  <a href="https://wa.me/919886518538" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact Planet10 on WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 3h12a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H9.2L5 20.2V16H4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3z"/></svg></a>
   <script src="js/main.js"></script>
 </body>
 </html>
