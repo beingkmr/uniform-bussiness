@@ -84,9 +84,27 @@
     var presetLabel = solutionLabels[preset] || preset;
     if (presetLabel) {
       Array.prototype.forEach.call(solutionField.options, function (option) {
-        if (option.value === presetLabel) solutionField.value = presetLabel;
+        if (option.value === presetLabel || option.text === presetLabel) solutionField.value = option.value;
       });
     }
+  }
+
+  function syncConditionalFields() {
+    if (!solutionField) return;
+    var selected = solutionField.value;
+    document.querySelectorAll('.conditional-block').forEach(function (block) {
+      var show = block.getAttribute('data-solution') === selected;
+      block.hidden = !show;
+      block.classList.toggle('is-visible', show);
+      block.querySelectorAll('input, select, textarea').forEach(function (field) {
+        field.disabled = !show;
+      });
+    });
+  }
+
+  if (solutionField) {
+    solutionField.addEventListener('change', syncConditionalFields);
+    syncConditionalFields();
   }
 
   var year = document.getElementById('currentYear');
